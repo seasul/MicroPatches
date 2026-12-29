@@ -24,7 +24,7 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
-    <PackageReference Include="MicroWrath.Generator.Tasks" Version="0.10.0-prerelease-20240811-1424" IncludeAssets="build" />
+    <PackageReference Include="MicroWrath.Generator.Tasks" Version="0.10.0-prerelease-*" />
   </ItemGroup>
 
   <ItemGroup>
